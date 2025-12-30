@@ -1,0 +1,7 @@
+{
+  "name": "Retro Gaming Polo",
+  "description": "A high-performance 16-bit style gaming portal with interactive scroll animations, a smart AI chatbot, and Discord integration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
